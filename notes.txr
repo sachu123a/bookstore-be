@@ -1,0 +1,53 @@
+npm init -y
+npm i express
+npm i cors
+
+
+
+sachunithin7030_db_user
+
+RzvfErjSVrMjylCM
+
+mongodb://<db_username>:RzvfErjSVrMjylCM@ac-rw8vvxq-shard-00-00.ybixnsw.mongodb.net:27017,ac-rw8vvxq-shard-00-01.ybixnsw.mongodb.net:27017,ac-rw8vvxq-shard-00-02.ybixnsw.mongodb.net:27017/?ssl=true&replicaSet=atlas-yvy1bc-shard-0&authSource=admin
+
+Environment variables are dynamic, named key-value pairs stored outside the source code that configure how software and operating systems run
+
+Dotenv is a lightweight library and utility tool that loads environment variables from a .env file into your application's environment (such as process.env in Node.js).
+
+
+What is Middleware?
+Middleware is a function that executes between the incoming request and the final response in an application.
+
+
+There are mainly 5 types of middleware in Express.js.
+1. Application-Level Middleware
+Applied to the entire application or specific routes.
+Used for logging, authentication, etc.
+
+2. Router-Level Middleware
+- Applied to a specific router.
+- Used to protect or process particular routes.
+
+3. Built-in Middleware
+- Middleware provided by Express.js itself.
+- Used for common tasks like parsing request data and serving static files.
+
+4. Third-Party Middleware
+- Middleware developed by external developers or packages.
+- Installed using npm.
+
+5. Error-Handling Middleware
+- Used to handle errors in an Express application.
+- It has four parameters: err, req, res, and next.
+
+
+In express.js, next() is a callback functiion that passes control from the current middleare to the next middleware or route hadler in the stack
+
+Multer is an npm package commonly used in Node.js applications for handling multipart/form data, particularly for file uploads. It simplifies the process of handling file uploads by providing middleware that can be easily integrated into Express.js applications.
+
+Features of npm multer
+File Uploads: Allows uploading files from client-side forms to the server.
+Middleware: Integrates seamlessly with Express.js middleware, making it easy to handle file uploads within routes.
+File Storage: Provides options for storing uploaded files on the server, such as in-memory storage, disk storage, or using a custom storage engine.
+File Filtering: Supports filtering uploaded files based on file type, size, and other criteria.
+Error Handling: Offers error handling for file uploads, including handling file size limits, invalid file types, and other upload-related errors.
